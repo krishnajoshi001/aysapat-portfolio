@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+.vercel
+
+# secrets
+.env*
+*.pem
+
+# generated and local files
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+.DS_Store
+.github/modernize/
